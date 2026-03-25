@@ -1,6 +1,7 @@
-# M05T07 – Bootstrap: Chess Shopping Page
+# Chess Shopping Page
 
 A responsive product listing page for a fictional chess equipment supplier, built with Bootstrap 5. This project is submitted as Practical Task 1 for **M07T01 – Deployment of Static Websites** (HyperionDev AI Engineering, Level 2).
+[Originally built for M05T07]
 
 ## Project Overview
 
@@ -10,7 +11,7 @@ The page displays a product catalogue for **Kruger Chess Suppliers**, featuring 
 
 | File | Description |
 |------|-------------|
-| [shopping.html](shopping.html) | Main (and only) HTML page |
+| [index.html](index.html) | Main (and only) HTML page |
 | [Images/](Images/) | Product and logo images |
 
 ## Features
@@ -29,4 +30,4 @@ The page displays a product catalogue for **Kruger Chess Suppliers**, featuring 
 
 ## How to View
 
-Open `shopping.html` directly in any modern browser — no build step or server required.
+Open `index.html` directly in any modern browser — no build step or server required.
